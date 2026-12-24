@@ -4,7 +4,12 @@ import MainNavigation from "../pages/navigation/MainNavigation";
 
 export default function RoutePage() {
   return (
-    <Router>
+    <Router
+      future={{
+        v7_startTransition: true,
+        v7_relativeSplatPath: true
+      }}
+    >
       <MainNavigation />
       <Routes>
         <Route path="/" element={<Home />} />

@@ -28,7 +28,7 @@
   left: 0;
   white-space: nowrap;
   will-change: transform;
-  animation: scroll 10s linear infinite;
+  animation: scroll 15s linear infinite;
 }
 
 .trackSkillContent {

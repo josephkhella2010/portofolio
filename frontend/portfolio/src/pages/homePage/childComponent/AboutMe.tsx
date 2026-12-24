@@ -5,40 +5,36 @@ import { useText } from "../../../utils/translationUtils";
 
 export default function AboutUs() {
   const { language } = useLanguage();
-  const words =
-    language === "sv"
-      ? ["Frontend Utvecklare", "Frontend Developer"]
-      : ["Frontend Developper", "Frontend Utvecklare"];
+  const word =
+    language === "sv" ? "FullStuck Utvecklare" : "FullStuck Developer";
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
-  const [, setLoop] = useState(0);
+  const wordLength = word.length;
+  const typingSpeed = 150;
   const GetText = useText();
-
   useEffect(() => {
-    const currentWord = words[currentWordIndex];
-    const typingSpeed = isDeleting ? 200 : 200;
-
     const handleTyping = () => {
-      if (isDeleting) {
-        setDisplayedText((prev) => prev.slice(0, -1));
-        if (displayedText === "") {
-          setIsDeleting(false);
-          setCurrentWordIndex((prev) => (prev + 1) % words.length);
+      if (!isDeleting) {
+        setDisplayedText(word.slice(0, currentWordIndex + 1));
+        setCurrentWordIndex((prev) => prev + 1);
+
+        if (currentWordIndex + 1 === wordLength) {
+          setIsDeleting(true);
         }
       } else {
-        setDisplayedText((prev) => currentWord.slice(0, prev.length + 1));
-        if (displayedText === currentWord) {
-          setIsDeleting(true);
-          setLoop((prev) => prev + 1);
+        setDisplayedText(word.slice(0, currentWordIndex - 1));
+        setCurrentWordIndex((prev) => prev - 1);
+
+        if (currentWordIndex - 1 === 0) {
+          setIsDeleting(false);
         }
       }
     };
 
     const timeout = setTimeout(handleTyping, typingSpeed);
-
     return () => clearTimeout(timeout);
-  }, [displayedText, isDeleting, currentWordIndex]);
+  }, [currentWordIndex, isDeleting, word, wordLength]);
 
   return (
     <div className={styles.mainContainer} id="aboutMe">

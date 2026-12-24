@@ -41,7 +41,7 @@ export default function FrontendSkillSection() {
             className={styles.arrowIcon}
             style={{
               transform: showList ? "rotate(-180deg)" : "rotate(0deg)",
-              transition: "transform 0.3s linear",
+              transition: "transform 0.3s linear"
             }}
           />
         </div>

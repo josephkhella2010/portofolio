@@ -13,6 +13,7 @@
 
 .AboutUsText {
   padding: 0.6rem;
+  min-height: 50px;
 }
 
 .AboutUsText h1 {
@@ -20,7 +21,7 @@
 }
 
 .AboutUsText h2 {
-  font-size: 3rem;
+  font-size: 2rem;
   color: red;
   min-height: 70px;
   display: flex;
@@ -119,6 +120,11 @@
 
 .skillContent h3 {
   color: #d49cb5;
+}
+
+.skillContent h5 {
+  color: #c8779b;
+  margin: 5px 0px;
 }
 
 .progressWrapper {
@@ -491,7 +497,7 @@ form button:hover {
 /*media query  */
 @media (max-width: 950px) {
   .skillWrapper {
-    height: 600px;
+    min-height: 600px;
   }
   .skillContent {
     width: 70%;

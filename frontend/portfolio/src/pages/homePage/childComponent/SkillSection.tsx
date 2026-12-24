@@ -36,11 +36,32 @@ export default function SkillSection() {
             <h3>{GetText("home/skillSection/headerThree")}</h3>
             <p>{GetText("home/skillSection/paragraphThree")}</p>
             <h3>{GetText("home/skillSection/headerFour")}</h3>
-            <p>
-              HTML, CSS, SCSS, Bootstrap , JavaScript, TS , Python , React , Vue
-              , node.js, Django , Next.js , CMS Strapi , Flask , MongoDB, SQlite
-              , Docker , Prisma.
-            </p>
+            <div>
+              <h5>Frontend Development</h5>
+              <p>
+                HTML5, CSS3, SCSS, Bootstrap, Tailwind CSS, JavaScript,
+                TypeScript, React, Vue.js, Next.js
+              </p>
+
+              <h5>Backend Development</h5>
+              <p>Node.js, Express.js, Python, Django, Flask, REST APIs</p>
+
+              <h5>Database & ORM</h5>
+              <p>MongoDB, SQLite, PostgreSQL, MySQL, Prisma</p>
+
+              <h5>Cloud Development</h5>
+              <p>
+                {" "}
+                AWS, IAM, Lambda, API Gateway, S3, EC2, CloudWatch, Serverless
+                Architecture, Cloud Deployment, Cloud Security
+              </p>
+
+              <h5>DevOps & Security & Automation</h5>
+              <p>
+                Git, GitHub, Linux, Docker, CI/CD, GitHub Actions,
+                Containerization, Automation, Deployment, Infrastructure as Code
+              </p>
+            </div>
             <h3>{GetText("home/skillSection/headerFive")}</h3>
             <p>VSCode, Git/GitHub, Figma,Trello</p>
           </div>
@@ -49,9 +70,25 @@ export default function SkillSection() {
 
       {skills === "education" && (
         <div className={styles.skillContent}>
+          <h3>2026 - 2027</h3>
+          <span>
+            {" "}
+            {GetText("home/skillSection/paragraphFourteen")} , Sundsgårdens
+            folkhögskola
+          </span>
+
+          <h3>2026 - 2026</h3>
+          <span> Cloud development (AWS ), NBI/Handelsakademin</span>
+
+          <h3>2026 - 2026</h3>
+          <span>
+            {GetText("home/skillSection/paragraphThirteen")} ,
+            NBI/Handelsakademin
+          </span>
+
           <h3>2023 - 2025</h3>
           <p>
-            {GetText("home/skillSection/paragraphFour")},{" "}
+            {GetText("home/skillSection/paragraphFour")} ,{" "}
             <span>Nackademin</span>
           </p>
           <h3>2021-2023</h3>
