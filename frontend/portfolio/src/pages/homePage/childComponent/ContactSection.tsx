@@ -40,7 +40,7 @@ export default function ContactSection() {
         return;
       }
       await axios.post(
-        "https://portofolio-backend-f615.onrender.com/api/send-email",
+        "https://portofolio-backend-b3xp.onrender.com/api/send-email",
         newSms
       );
       toast.success(GetText("contact/sucess"));

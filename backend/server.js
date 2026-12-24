@@ -78,11 +78,11 @@ app.get("/debug", (req, res) => {
   res.json({
     apiKeyLoaded: !!process.env.BREVO_API_KEY,
     apiKeyLength: process.env.BREVO_API_KEY?.length || 0,
-    userEmail: process.env.USER_EMAIL,
+    userEmail: process.env.USER_EMAIL
   });
 });
-app.use("/api/send-email", require("./RouterApi/sendSms"));
+app.use("/api", require("./RouterApi/sendSms"));
 // Start server
 app.listen(process.env.PORT || 3500, () => {
-  console.log("Server running...");
+  console.log(`Server running... http://localhost:${process.env.PORT}`);
 });
