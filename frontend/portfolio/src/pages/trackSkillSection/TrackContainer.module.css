@@ -15,7 +15,8 @@
   display: flex;
   align-items: center;
   border-radius: 10px;
-  box-shadow: 0px 0px 3px 3px rgba(249, 249, 249, 0.099),
+  box-shadow:
+    0px 0px 3px 3px rgba(249, 249, 249, 0.099),
     0px 0px 5px 5px rgba(249, 249, 249, 0.099),
     0px 0px 8px 8px rgba(249, 249, 249, 0.099),
     0px 0px 10px 10px rgba(249, 249, 249, 0.099);
@@ -23,16 +24,16 @@
 
 .trackSkillSection {
   display: flex;
-  gap: 20px;
+  gap: 10px;
   position: absolute;
   left: 0;
   white-space: nowrap;
   will-change: transform;
-  animation: scroll 15s linear infinite;
+  animation: scroll 20s linear infinite;
 }
 
 .trackSkillContent {
-  padding: 30px;
+  padding: 15px;
   flex-shrink: 0;
   white-space: nowrap;
   font-weight: 600;

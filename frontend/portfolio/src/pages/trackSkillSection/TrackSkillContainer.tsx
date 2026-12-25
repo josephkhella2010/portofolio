@@ -8,46 +8,34 @@ const Languages: string[] = [
   "JavaScript",
   "TypeScript",
   "React",
-  "Vue.js",
-  "Next.js",
-
-  // Backend
+  "Docker",
+  "CI/CD",
   "Node.js",
   "Express.js",
   "Python",
   "Django",
   "Flask",
   "REST APIs",
-
-  // Database
-  "MongoDB",
-  "SQLite",
-  "PostgreSQL",
-  "DynamoDB",
-  "Prisma",
-
-  // Cloud Development
   "AWS",
   "AWS IAM",
   "AWS Lambda",
   "API Gateway",
   "Amazon S3",
   "Serverless",
-
-  // DevOps
-  "Docker",
-  "Docker Compose",
+  "DynamoDB",
+  "MongoDB",
+  "PostgreSQL",
+  "Prisma",
   "Git",
   "GitHub",
   "Linux",
   "Bash",
-  "CI/CD",
   "GitHub Actions",
-  "Nginx",
-  "Terraform"
+  "Vue.js",
+  "Next.js"
 ];
 export default function TrackSkillContainer() {
-  const loop = [...Languages];
+  const loop = [...Languages, ...Languages];
 
   return (
     <div className={styles.trackSkillMainContainer}>
